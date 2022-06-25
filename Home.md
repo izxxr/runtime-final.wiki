@@ -1,5 +1,3 @@
-Welcome to the runtime-final wiki!
-
 # runtime-final
 Declare final Python classes and methods at runtime.
 
